@@ -265,7 +265,7 @@ Want the **image and text ads'** copy too? Pair it with [steadyfetch/google-ads-
 
 ## Keyword opportunity scorer — a form in, scored and clustered keywords out
 
-**What it does:** submit a keyword list through the built-in **n8n Form Trigger** (or run it manually with the demo list) → [steadyfetch/keyword-search-volume-scraper](https://apify.com/steadyfetch/keyword-search-volume-scraper) returns real Google Ads Keyword Planner figures through a licensed provider — **average monthly searches**, competition, top-of-page bid range, 12-month trend and **CPC wherever Google publishes one** — then an AI labels each keyword's **search intent**, a topic **cluster** and the **page type** worth building. A Code node scores every keyword `volume × (1 − competition/100) ÷ CPC`, sorts by it, and **Remove Duplicates** skips anything already scored for that country in an earlier run. New rows go to Google Sheets; the ten best opportunities go to Slack.
+**What it does:** submit a keyword list through the built-in **n8n Form Trigger** (or run it manually with the demo list) → [steadyfetch/keyword-search-volume-scraper](https://apify.com/steadyfetch/keyword-search-volume-scraper) returns real Google Ads Keyword Planner figures — **average monthly searches**, competition, top-of-page bid range, 12-month trend and **CPC wherever Google publishes one** — then an AI labels each keyword's **search intent**, a topic **cluster** and the **page type** worth building. A Code node scores every keyword `volume × (1 − competition/100) ÷ CPC`, sorts by it, and **Remove Duplicates** skips anything already scored for that country in an earlier run. New rows go to Google Sheets; the ten best opportunities go to Slack.
 
 No modelled numbers, no invented difficulty score; keywords Google has no data for come back uncharged. Switch `mode` to `ideas` to expand each keyword into new keyword ideas with the same metrics.
 
@@ -300,7 +300,7 @@ The score favours high volume, low competition and cheap clicks. Reweight it in 
 
 ### Cost
 
-[steadyfetch/keyword-search-volume-scraper](https://apify.com/steadyfetch/keyword-search-volume-scraper) — pay per keyword with data, no minimum batch. A run that buys fresh data also pays one fresh-lookup fee (runs answered from the actor's 30-day cache pay none); the live prices are on its Pricing tab. 50 fresh keywords are at most 50 keywords and one lookup fee; set the run's Maximum cost per run to at least $0.25.
+[steadyfetch/keyword-search-volume-scraper](https://apify.com/steadyfetch/keyword-search-volume-scraper) — pay per keyword with data, no minimum batch. A run that looks up fresh data also pays one fresh-lookup fee (runs answered from the actor's 30-day cache pay none); the live prices are on its Pricing tab. 50 fresh keywords are at most 50 keywords and one lookup fee; set the run's Maximum cost per run to at least $0.25.
 
 ---
 
