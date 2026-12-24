@@ -27,15 +27,15 @@ Free n8n workflows for ad-creative, Instagram and keyword data pipelines. No com
 | `cta` | Shop Now |
 | `transcript` | full speech-to-text, any video length |
 | `seconds` | 32.8 |
-| `charged` | `true` / `false` — expired links & music-only ads are **$0** |
+| `charged` | `true` / `false` — expired links & music-only ads are **not charged** |
 
 The last node appends one row per item to **Google Sheets** (connect your Google account and pick a sheet), or swap it for Airtable, Slack, or a database.
 
 ### Cost
 
-- Ad scraping: [curious_coder/facebook-ads-library-scraper](https://apify.com/curious_coder/facebook-ads-library-scraper) — $0.75 / 1,000 ads
-- Transcription: [steadyfetch/facebook-ads-transcript-scraper](https://apify.com/steadyfetch/facebook-ads-transcript-scraper) — from $10.00 / 1,000 ad creative transcripts, **charged only when a transcript is delivered**
-- A 20-ad test run ≈ **$0.42**. Apify's free $5 credit covers it many times over.
+- Ad scraping: [curious_coder/facebook-ads-library-scraper](https://apify.com/curious_coder/facebook-ads-library-scraper) — pay per result; the live price is on its Pricing tab
+- Transcription: [steadyfetch/facebook-ads-transcript-scraper](https://apify.com/steadyfetch/facebook-ads-transcript-scraper) — pay per ad creative transcript, **charged only when a transcript is delivered**; the live price is on its Pricing tab
+- A 20-ad test run is at most 20 scraped ads and 20 transcripts. Apify's free credit covers it.
 
 ### Swap-friendly
 
@@ -68,7 +68,7 @@ The transcription step accepts **any** ad-library scraper's output (it deep-scan
 | `seconds` | 36.7 |
 | `transcript_words` | 58 |
 | `language` | en |
-| `charged` | `true` / `false` — expired links & music-only ads are **$0** |
+| `charged` | `true` / `false` — expired links & music-only ads are **not charged** |
 | `transcript` | full speech-to-text, any video length |
 
 The last node appends one row per item to **Google Sheets** (connect your Google account and pick a sheet), or swap it for Airtable, Slack, or a database.
@@ -113,9 +113,9 @@ The last node appends one row per item to **Google Sheets** (connect your Google
 
 ### Cost
 
-- Top Ads scraping: [azzouzana/tiktok-creative-center-top-ads-scraper](https://apify.com/azzouzana/tiktok-creative-center-top-ads-scraper) — $1.00 / 1,000 ads at the time of writing (check its Pricing tab)
-- Transcription: [steadyfetch/tiktok-ads-transcript-scraper](https://apify.com/steadyfetch/tiktok-ads-transcript-scraper) — from $8.00 / 1,000 ad video transcripts, **charged only when a transcript is delivered**
-- A 25-ad test run ≈ **$0.53 at most** (less when some ads are music-only). Apify's free $5 credit covers it many times over.
+- Top Ads scraping: [azzouzana/tiktok-creative-center-top-ads-scraper](https://apify.com/azzouzana/tiktok-creative-center-top-ads-scraper) — pay per result; the live price is on its Pricing tab
+- Transcription: [steadyfetch/tiktok-ads-transcript-scraper](https://apify.com/steadyfetch/tiktok-ads-transcript-scraper) — pay per ad video transcript, **charged only when a transcript is delivered**; the live price is on its Pricing tab
+- A 25-ad test run is at most 25 scraped ads and 25 transcripts (less when some ads are music-only). Apify's free credit covers it.
 
 ### Swap the scraper
 
@@ -163,9 +163,9 @@ Rows are appended to **Google Sheets**; the digest goes to **Slack**. Swap eithe
 
 ### Cost
 
-- Ad Library scraping: [silva95gustavo/linkedin-ad-library-scraper](https://apify.com/silva95gustavo/linkedin-ad-library-scraper) — $2.00–4.00 / 1,000 ads at the time of writing (check its Pricing tab)
-- Transcription: [steadyfetch/linkedin-ads-transcript-scraper](https://apify.com/steadyfetch/linkedin-ads-transcript-scraper) — from $8.00 / 1,000 ad creative transcripts, **charged only when text is delivered**
-- A 25-ad test run ≈ **$0.60 at most** (video and image ads both deliver; text-free creatives are not charged). Apify's free $5 credit covers it many times over.
+- Ad Library scraping: [silva95gustavo/linkedin-ad-library-scraper](https://apify.com/silva95gustavo/linkedin-ad-library-scraper) — pay per result; the live price is on its Pricing tab
+- Transcription: [steadyfetch/linkedin-ads-transcript-scraper](https://apify.com/steadyfetch/linkedin-ads-transcript-scraper) — pay per ad creative transcript, **charged only when text is delivered**; the live price is on its Pricing tab
+- A 25-ad test run is at most 25 scraped ads and 25 transcripts (video and image ads both deliver; text-free creatives are not charged). Apify's free credit covers it.
 
 ### Swap the scraper
 
@@ -210,9 +210,9 @@ Silent ads still reach the sheet with their status, so nothing goes missing. Row
 
 ### Cost
 
-- Transparency Center scraping: [silva95gustavo/google-ads-scraper](https://apify.com/silva95gustavo/google-ads-scraper) — $1.90 / 1,000 ads at the time of writing (check its Pricing tab)
-- Transcription: [steadyfetch/google-ads-video-transcript-scraper](https://apify.com/steadyfetch/google-ads-video-transcript-scraper) — from $8.00 / 1,000 video ad transcripts, **charged only when a transcript is delivered**
-- A 25-ad test run ≈ **$0.55 at most** (text and image ads are not charged). Apify's free $5 credit covers it many times over.
+- Transparency Center scraping: [silva95gustavo/google-ads-scraper](https://apify.com/silva95gustavo/google-ads-scraper) — pay per result; the live price is on its Pricing tab
+- Transcription: [steadyfetch/google-ads-video-transcript-scraper](https://apify.com/steadyfetch/google-ads-video-transcript-scraper) — pay per video ad transcript, **charged only when a transcript is delivered**; the live price is on its Pricing tab
+- A 25-ad test run is at most 25 scraped ads and 25 transcripts (text and image ads are not charged). Apify's free credit covers it.
 
 ### Swap the scraper
 
@@ -254,12 +254,12 @@ Want the **image and text ads'** copy too? Pair it with [steadyfetch/google-ads-
 | `rewrite_for_my_brand` *(AI)* | your hook, rewritten in ≤20 words |
 | `likes` · `plays` · `seconds` · `transcript_words` | 18,985 · 299,322 · 69.6 · 146 |
 | `language` · `status` · `caption` | English · `transcribed` (only these are charged) · the post caption |
-| `charged` | `true` / `false` — silent reels and dead links are **$0** |
+| `charged` | `true` / `false` — silent reels and dead links are **not charged** |
 | `transcript` | full speech-to-text, any length |
 
 ### Cost
 
-[steadyfetch/instagram-reel-transcript-scraper](https://apify.com/steadyfetch/instagram-reel-transcript-scraper) — from $7.50 / 1,000 reels on Apify's Business plan ($15.00 on the free plan), plus $0.005 per minute beyond the first 3 minutes of a long video. A 10-reel test ≈ **$0.15**.
+[steadyfetch/instagram-reel-transcript-scraper](https://apify.com/steadyfetch/instagram-reel-transcript-scraper) — pay per reel, plus a charge per minute beyond the first 3 minutes of a long video; the live prices are on its Pricing tab. A 10-reel test is at most 10 reels.
 
 ---
 
@@ -294,13 +294,13 @@ No modelled numbers, no invented difficulty score; keywords Google has no data f
 | `cpc_usd` | average CPC, `null` where Google publishes none |
 | `competition` · `competition_index` · `low_top_of_page_bid_usd` · `high_top_of_page_bid_usd` | LOW / MEDIUM / HIGH, 0–100, and the bid range |
 | `trend` · `data_as_of` | `rising` / `flat` / `falling` and the last month Google reported |
-| `charged` | `true` / `false` — no-data keywords are **$0** |
+| `charged` | `true` / `false` — no-data keywords are **not charged** |
 
 The score favours high volume, low competition and cheap clicks. Reweight it in the *Score the opportunity* Code node.
 
 ### Cost
 
-[steadyfetch/keyword-search-volume-scraper](https://apify.com/steadyfetch/keyword-search-volume-scraper) — from $2.00 / 1,000 keywords on Apify's Business plan ($8.00 on the free plan), no minimum batch. From 16 September 2026 a run that buys fresh data also pays one $0.19 fresh-lookup fee (runs answered from the actor's 30-day cache pay none). 50 fresh keywords ≈ **$0.59** on the free plan ($0.40 before that date); set the run's Maximum cost per run to at least $0.25.
+[steadyfetch/keyword-search-volume-scraper](https://apify.com/steadyfetch/keyword-search-volume-scraper) — pay per keyword with data, no minimum batch. A run that buys fresh data also pays one fresh-lookup fee (runs answered from the actor's 30-day cache pay none); the live prices are on its Pricing tab. 50 fresh keywords are at most 50 keywords and one lookup fee; set the run's Maximum cost per run to at least $0.25.
 
 ---
 
@@ -333,13 +333,13 @@ The score favours high volume, low competition and cheap clicks. Reweight it in 
 | `likes` · `comments` · `plays` | 19,990 · 140 · — |
 | `engagement` · `account_median_engagement` · `is_viral` | 20,130 · 8,400 · `true` |
 | `caption` | "How it started 👉 how it's going…" |
-| `charged` | `true` / `false` — posts we could not deliver are **$0** |
+| `charged` | `true` / `false` — posts we could not deliver are **not charged** |
 
 Raise `viralMultiplier` to 3 for a quieter alert.
 
 ### Cost
 
-[steadyfetch/instagram-profile-posts](https://apify.com/steadyfetch/instagram-profile-posts) — from $0.60 / 1,000 posts on Apify's Business plan ($2.40 on the free plan). Two profiles × 30 posts ≈ **$0.15** on the free plan. From 16 September 2026 each profile that delivers posts adds one $0.003 profile lookup (two profiles ≈ $0.006 more); a profile that delivers nothing pays none.
+[steadyfetch/instagram-profile-posts](https://apify.com/steadyfetch/instagram-profile-posts) — pay per post, plus one profile lookup for each profile that delivers posts; a fresh read that finds nothing new pays a small check fee instead. The live prices are on its Pricing tab. Two profiles × 30 posts are at most 60 posts and two lookups.
 
 
 ---
